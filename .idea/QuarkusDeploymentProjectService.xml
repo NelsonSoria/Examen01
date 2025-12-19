@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="QuarkusDeploymentProjectService">
+    <option name="modules">
+      <map>
+        <entry key="evaluacion-sumativa-Nelson-Soria.app-clientes.main">
+          <value>
+            <ModuleState>
+              <option name="hash" value="1300123618" />
+              <option name="version" value="1" />
+            </ModuleState>
+          </value>
+        </entry>
+        <entry key="evaluacion-sumativa-Nelson-Soria.app-prestamos.main">
+          <value>
+            <ModuleState>
+              <option name="hash" value="2025757742" />
+              <option name="version" value="1" />
+            </ModuleState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
